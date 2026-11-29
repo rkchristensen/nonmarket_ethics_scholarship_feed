@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-28T20:53:22.835794+00:00",
+  "updated_at": "2026-11-29T21:15:54.648455+00:00",
   "government": [
+    {
+      "title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbanization Coupling Coordination and Differentiated Governance in China\u2019s Shrinking Cities",
+      "short_title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbaniz\u2026",
+      "url": "https://doi.org/10.1061/jupddm.upeng-6603",
+      "source": "Journal of Urban Planning and Development",
+      "published_at": "2027-06-01T00:00:00+00:00",
+      "sentiment": "positive"
+    },
     {
       "title": "Does digital government improve environmental governance efficiency?",
       "short_title": "Does digital government improve environmental governance efficiency?",
@@ -14,15 +22,23 @@
       "short_title": "AI Regulation and Its Social Impacts on Public Policy",
       "url": "https://doi.org/10.55737/rl.v5i1.26181",
       "source": "Regional Lens",
-      "published_at": "2026-11-28T20:53:22.569934+00:00",
+      "published_at": "2026-11-29T21:15:54.426120+00:00",
       "sentiment": "positive"
+    },
+    {
+      "title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bilan d\u2019une recherche immersive en Police Judiciaire fran\u00e7aise",
+      "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
+      "url": "https://doi.org/10.3917/gmp.pr1.0009",
+      "source": "Gestion et management public",
+      "published_at": "2026-11-29T21:15:53.087151+00:00",
+      "sentiment": "negative"
     },
     {
       "title": "A blockchain-based digital governance framework for public subsidy reform: a design science approach",
       "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082535",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-11-28T20:53:19.994422+00:00",
+      "published_at": "2026-11-29T21:15:52.759023+00:00",
       "sentiment": "positive"
     },
     {
@@ -30,7 +46,7 @@
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-11-28T20:53:19.994385+00:00",
+      "published_at": "2026-11-29T21:15:52.759001+00:00",
       "sentiment": "positive"
     },
     {
@@ -38,7 +54,7 @@
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-11-28T20:53:19.994288+00:00",
+      "published_at": "2026-11-29T21:15:52.758945+00:00",
       "sentiment": "positive"
     },
     {
@@ -46,7 +62,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-11-28T20:53:19.994206+00:00",
+      "published_at": "2026-11-29T21:15:52.758899+00:00",
       "sentiment": "positive"
     },
     {
@@ -54,7 +70,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-11-28T20:53:19.994195+00:00",
+      "published_at": "2026-11-29T21:15:52.758892+00:00",
       "sentiment": "positive"
     },
     {
@@ -62,7 +78,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-11-28T20:53:19.994039+00:00",
+      "published_at": "2026-11-29T21:15:52.758808+00:00",
       "sentiment": "negative"
     },
     {
@@ -70,7 +86,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-11-28T20:53:19.993975+00:00",
+      "published_at": "2026-11-29T21:15:52.758771+00:00",
       "sentiment": "negative"
     },
     {
@@ -78,7 +94,7 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2026-11-28T20:53:19.993880+00:00",
+      "published_at": "2026-11-29T21:15:52.758710+00:00",
       "sentiment": "negative"
     }
   ],
