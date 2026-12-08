@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:15:23.229303+00:00",
+  "updated_at": "2026-12-08T02:57:00.077326+00:00",
   "government": [
     {
       "title": "Does digital government improve environmental governance efficiency?",
@@ -18,11 +18,43 @@
       "sentiment": "negative"
     },
     {
+      "title": "The Legal Foundations for the Evolving Role of Oversight Bodies in Combating Corruption in Iraq",
+      "short_title": "The Legal Foundations for the Evolving Role of Oversight Bodies in Combating Corruption in Iraq",
+      "url": "https://doi.org/10.61838/kman.isslp.564",
+      "source": "Interdisciplinary Studies in Society, Law, and Politics",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "The relationship between e-government development and corruption perceptions: a cross-country analytical study",
+      "short_title": "The relationship between e-government development and corruption perceptions: a cross-country\u2026",
+      "url": "https://doi.org/10.1504/eg.2027.10082391",
+      "source": "Electronic Government, an International Journal",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Evaluation of the Policymaking System and Institutions for Combating Administrative Corruption in Afghanistan during the Republican Period (2004\u20132021)",
+      "short_title": "Evaluation of the Policymaking System and Institutions for Combating Administrative Corruption\u2026",
+      "url": "https://doi.org/10.61838/jhrlp.383",
+      "source": "Journal of Historical Research, Law and Policy",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Prevention of Conflicts of Interest in Integrated Territorial Development in Moscow: Implementation of CSTO Anti-Corruption Standards in Urban Planning Zoning",
+      "short_title": "Prevention of Conflicts of Interest in Integrated Territorial Development in Moscow: Implement\u2026",
+      "url": "https://doi.org/10.18572/2500-0292-2026-4-9-14",
+      "source": "Town-Planning Law",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
       "title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bilan d\u2019une recherche immersive en Police Judiciaire fran\u00e7aise",
       "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0009",
       "source": "Gestion et management public",
-      "published_at": "2026-12-06T21:15:22.951405+00:00",
+      "published_at": "2026-12-08T02:56:57.785863+00:00",
       "sentiment": "negative"
     },
     {
@@ -30,7 +62,7 @@
       "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082535",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-06T21:15:22.565812+00:00",
+      "published_at": "2026-12-08T02:56:55.465921+00:00",
       "sentiment": "positive"
     },
     {
@@ -38,7 +70,7 @@
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-12-06T21:15:22.565778+00:00",
+      "published_at": "2026-12-08T02:56:55.465884+00:00",
       "sentiment": "positive"
     },
     {
@@ -46,7 +78,7 @@
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-06T21:15:22.565707+00:00",
+      "published_at": "2026-12-08T02:56:55.465809+00:00",
       "sentiment": "positive"
     },
     {
@@ -54,7 +86,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-06T21:15:22.565649+00:00",
+      "published_at": "2026-12-08T02:56:55.465745+00:00",
       "sentiment": "positive"
     },
     {
@@ -62,7 +94,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-06T21:15:22.565642+00:00",
+      "published_at": "2026-12-08T02:56:55.465736+00:00",
       "sentiment": "positive"
     },
     {
@@ -70,7 +102,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-06T21:15:22.565545+00:00",
+      "published_at": "2026-12-08T02:56:55.465601+00:00",
       "sentiment": "negative"
     },
     {
@@ -78,7 +110,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-06T21:15:22.565497+00:00",
+      "published_at": "2026-12-08T02:56:55.465549+00:00",
       "sentiment": "negative"
     },
     {
@@ -86,7 +118,95 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-06T21:15:22.565426+00:00",
+      "published_at": "2026-12-08T02:56:55.465471+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "ANTI-CORRUPTION CULTURE AS A FACTOR OF UNIVERSITY ECONOMIC RESILIENCE",
+      "short_title": "ANTI-CORRUPTION CULTURE AS A FACTOR OF UNIVERSITY ECONOMIC RESILIENCE",
+      "url": "https://doi.org/10.32782/2312-7872.4.2026.9",
+      "source": "Economics and Management",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Big Data Analytics for Early Detection of Government Financial Corruption Indicators",
+      "short_title": "Big Data Analytics for Early Detection of Government Financial Corruption Indicators",
+      "url": "https://doi.org/10.21070/ijler.v22i1.1783",
+      "source": "Indonesian Journal of Law and Economics Review",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Government Audits of Municipal Corruption and Belief Updating: Experimental Evidence",
+      "short_title": "Government Audits of Municipal Corruption and Belief Updating: Experimental Evidence",
+      "url": "https://doi.org/10.1177/00104140261514042",
+      "source": "Comparative Political Studies",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Capital Gains or Pains? Capital Structure, Corruption, and Firm Performance in ASEAN Markets",
+      "short_title": "Capital Gains or Pains? Capital Structure, Corruption, and Firm Performance in ASEAN Markets",
+      "url": "https://doi.org/10.47836/ijeam.20.3.04",
+      "source": "International Journal of Economics and Management",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "The Authority of Village Heads in Managing Village Funds and the Potential for Corruption Offenses in the Era of Village Autonomy",
+      "short_title": "The Authority of Village Heads in Managing Village Funds and the Potential for Corruption Offe\u2026",
+      "url": "https://doi.org/10.58806/ijirme.2026.v5i12n02",
+      "source": "International Journal of Innovative Research in Multidisciplinary Education",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Committed, Yet Strained: An Investigation of How Witnessing Corruption Shapes the Interplay Between Public Sector Commitment and Job-Related Strain",
+      "short_title": "Committed, Yet Strained: An Investigation of How Witnessing Corruption Shapes the Interplay Be\u2026",
+      "url": "https://doi.org/10.1080/01900692.2026.2760467",
+      "source": "International Journal of Public Administration",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Women-Led Corruption Networks in The Sex Industry and Environmental Vulnerability: A Political Ecology Study in the Disaster-Prone Region of Tegal-Brebes",
+      "short_title": "Women-Led Corruption Networks in The Sex Industry and Environmental Vulnerability: A Political\u2026",
+      "url": "https://doi.org/10.58451/ijebss.v3i8.317",
+      "source": "International Journal of Engineering Business and Social Science",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Korrupsiyaga qarshi kurashishda raqamli texnologiyalardan va sun\u2019iy intellektdan foydalanish bo\u2018yicha xorijiy tajriba",
+      "short_title": "Korrupsiyaga qarshi kurashishda raqamli texnologiyalardan va sun\u2019iy intellektdan foydalanish b\u2026",
+      "url": "https://doi.org/10.47689/2181-1415-vol7-iss6-pp36-44",
+      "source": "\u041e\u0431\u0449\u0435\u0441\u0442\u0432\u043e \u0438 \u0438\u043d\u043d\u043e\u0432\u0430\u0446\u0438\u0438",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Conceptions of Accountability Reflected in PA and SW Curricula: Why It Matters in Understanding Nonprofit Management Education",
+      "short_title": "Conceptions of Accountability Reflected in PA and SW Curricula: Why It Matters in Understandin\u2026",
+      "url": "https://doi.org/10.1177/15236803261501831",
+      "source": "Journal of Public Affairs Education",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Protection of Mortgage Holders on State-Seized Assets in Corruption Cases",
+      "short_title": "Protection of Mortgage Holders on State-Seized Assets in Corruption Cases",
+      "url": "https://doi.org/10.25077/alj.v10i1.178",
+      "source": "Andalas Law Journal",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Forms and Mechanisms of Corruption Affecting Disaster Risk Management Efforts in Nigeria",
+      "short_title": "Forms and Mechanisms of Corruption Affecting Disaster Risk Management Efforts in Nigeria",
+      "url": "https://doi.org/10.70382/ajaias.v14i2.0130",
+      "source": "Journal of African Innovation and Advanced Studies",
+      "published_at": "2026-12-04T00:00:00+00:00",
       "sentiment": "negative"
     }
   ],
@@ -97,6 +217,30 @@
       "url": "https://doi.org/10.58764/j.prwkl.2027.5.277",
       "source": "Perwakilan: Journal of Good Governance, Diplomacy, Customary Institutionalization and Social Networks",
       "published_at": "2027-01-05T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "COMMUNICATING GLOBAL ANTI-CORRUPTION NORMS AND DOMESTIC GOVERNANCE EFFECTIVENESS: AN ASSESSMENT OF INTERNATIONAL ACCOUNTABILITY IN NIGERIA",
+      "short_title": "COMMUNICATING GLOBAL ANTI-CORRUPTION NORMS AND DOMESTIC GOVERNANCE EFFECTIVENESS: AN ASSESSMEN\u2026",
+      "url": "https://doi.org/10.70382/tijfrms.v14i7.092",
+      "source": "International Journal of Financial Research and Management Science",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Conceptions of Accountability Reflected in PA and SW Curricula: Why It Matters in Understanding Nonprofit Management Education",
+      "short_title": "Conceptions of Accountability Reflected in PA and SW Curricula: Why It Matters in Understandin\u2026",
+      "url": "https://doi.org/10.1177/15236803261501831",
+      "source": "Journal of Public Affairs Education",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Forms and Mechanisms of Corruption Affecting Disaster Risk Management Efforts in Nigeria",
+      "short_title": "Forms and Mechanisms of Corruption Affecting Disaster Risk Management Efforts in Nigeria",
+      "url": "https://doi.org/10.70382/ajaias.v14i2.0130",
+      "source": "Journal of African Innovation and Advanced Studies",
+      "published_at": "2026-12-04T00:00:00+00:00",
       "sentiment": "negative"
     }
   ]
