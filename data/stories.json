@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-09T00:03:16.948628+00:00",
+  "updated_at": "2026-12-10T04:05:38.155077+00:00",
   "government": [
-    {
-      "title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbanization Coupling Coordination and Differentiated Governance in China\u2019s Shrinking Cities",
-      "short_title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbaniz\u2026",
-      "url": "https://doi.org/10.1061/jupddm.upeng-6603",
-      "source": "Journal of Urban Planning and Development",
-      "published_at": "2027-06-01T00:00:00+00:00",
-      "sentiment": "positive"
-    },
     {
       "title": "Does digital government improve environmental governance efficiency?",
       "short_title": "Does digital government improve environmental governance efficiency?",
@@ -18,59 +10,11 @@
       "sentiment": "positive"
     },
     {
-      "title": "Islamic Political Ethics and the Sustainability of Public Institutions: Reassessing Amanah, 'Adl and Shura in Contemporary Muslim Societies",
-      "short_title": "Islamic Political Ethics and the Sustainability of Public Institutions: Reassessing Amanah, 'A\u2026",
-      "url": "https://doi.org/10.58764/j.prwkl.2027.5.277",
-      "source": "Perwakilan: Journal of Good Governance, Diplomacy, Customary Institutionalization and Social Networks",
-      "published_at": "2027-01-05T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "The Legal Foundations for the Evolving Role of Oversight Bodies in Combating Corruption in Iraq",
-      "short_title": "The Legal Foundations for the Evolving Role of Oversight Bodies in Combating Corruption in Iraq",
-      "url": "https://doi.org/10.61838/kman.isslp.564",
-      "source": "Interdisciplinary Studies in Society, Law, and Politics",
-      "published_at": "2027-01-01T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "The relationship between e-government development and corruption perceptions: a cross-country analytical study",
-      "short_title": "The relationship between e-government development and corruption perceptions: a cross-country\u2026",
-      "url": "https://doi.org/10.1504/eg.2027.10082391",
-      "source": "Electronic Government, an International Journal",
-      "published_at": "2027-01-01T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Evaluation of the Policymaking System and Institutions for Combating Administrative Corruption in Afghanistan during the Republican Period (2004\u20132021)",
-      "short_title": "Evaluation of the Policymaking System and Institutions for Combating Administrative Corruption\u2026",
-      "url": "https://doi.org/10.61838/jhrlp.383",
-      "source": "Journal of Historical Research, Law and Policy",
-      "published_at": "2027-01-01T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Prevention of Conflicts of Interest in Integrated Territorial Development in Moscow: Implementation of CSTO Anti-Corruption Standards in Urban Planning Zoning",
-      "short_title": "Prevention of Conflicts of Interest in Integrated Territorial Development in Moscow: Implement\u2026",
-      "url": "https://doi.org/10.18572/2500-0292-2026-4-9-14",
-      "source": "Town-Planning Law",
-      "published_at": "2026-12-24T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "AI Regulation and Its Social Impacts on Public Policy",
-      "short_title": "AI Regulation and Its Social Impacts on Public Policy",
-      "url": "https://doi.org/10.55737/rl.v5i1.26181",
-      "source": "Regional Lens",
-      "published_at": "2026-12-09T00:03:15.731977+00:00",
-      "sentiment": "positive"
-    },
-    {
       "title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bilan d\u2019une recherche immersive en Police Judiciaire fran\u00e7aise",
       "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0009",
       "source": "Gestion et management public",
-      "published_at": "2026-12-09T00:03:02.473897+00:00",
+      "published_at": "2026-12-10T04:05:37.434819+00:00",
       "sentiment": "negative"
     },
     {
@@ -78,7 +22,7 @@
       "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082535",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-09T00:03:00.973875+00:00",
+      "published_at": "2026-12-10T04:05:37.137907+00:00",
       "sentiment": "positive"
     },
     {
@@ -86,7 +30,7 @@
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-12-09T00:03:00.973825+00:00",
+      "published_at": "2026-12-10T04:05:37.137812+00:00",
       "sentiment": "positive"
     },
     {
@@ -94,7 +38,7 @@
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-09T00:03:00.973728+00:00",
+      "published_at": "2026-12-10T04:05:37.137603+00:00",
       "sentiment": "positive"
     },
     {
@@ -102,7 +46,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-09T00:03:00.973646+00:00",
+      "published_at": "2026-12-10T04:05:37.137456+00:00",
       "sentiment": "positive"
     },
     {
@@ -110,7 +54,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-09T00:03:00.973635+00:00",
+      "published_at": "2026-12-10T04:05:37.137434+00:00",
       "sentiment": "positive"
     },
     {
@@ -118,7 +62,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-09T00:03:00.973488+00:00",
+      "published_at": "2026-12-10T04:05:37.137171+00:00",
       "sentiment": "negative"
     },
     {
@@ -126,7 +70,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-09T00:03:00.973406+00:00",
+      "published_at": "2026-12-10T04:05:37.137042+00:00",
       "sentiment": "negative"
     },
     {
@@ -134,90 +78,9 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-09T00:03:00.973306+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Amanah Leadership and Hisbah Speak-Up Culture: Ethical Infrastructure for Corruption-Resistant Institutions",
-      "short_title": "Amanah Leadership and Hisbah Speak-Up Culture: Ethical Infrastructure for Corruption-Resistant\u2026",
-      "url": "https://doi.org/10.67983/pk390h93",
-      "source": "Analitika: Journal of Management and Finance",
-      "published_at": "2026-12-08T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Police-Led Asset Recovery in Indonesian Corruption Cases: A Socio-Legal Study of Polresta Tangerang, 2021\u20132025",
-      "short_title": "Police-Led Asset Recovery in Indonesian Corruption Cases: A Socio-Legal Study of Polresta Tang\u2026",
-      "url": "https://doi.org/10.35879/jik.v20i3.757",
-      "source": "Jurnal Ilmu Kepolisian",
-      "published_at": "2026-12-08T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Coopera\u00e7\u00e3o interinstitucional entre Pol\u00edcia Federal e Controladoria-Geral da Uni\u00e3o em investiga\u00e7\u00f5es sobre crimes de corrup\u00e7\u00e3o",
-      "short_title": "Coopera\u00e7\u00e3o interinstitucional entre Pol\u00edcia Federal e Controladoria-Geral da Uni\u00e3o em investig\u2026",
-      "url": "https://doi.org/10.36428/revistadacgu.v18i34.1068",
-      "source": "Revista da CGU",
-      "published_at": "2026-12-08T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "ANTI-CORRUPTION CULTURE AS A FACTOR OF UNIVERSITY ECONOMIC RESILIENCE",
-      "short_title": "ANTI-CORRUPTION CULTURE AS A FACTOR OF UNIVERSITY ECONOMIC RESILIENCE",
-      "url": "https://doi.org/10.32782/2312-7872.4.2026.9",
-      "source": "Economics and Management",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Duality of Corruption Criminal Act Regulation: A Comparative Analysis of the Elements of Crimes and Sanctions in the New Indonesian Criminal Code and the Corruption Eradication Law",
-      "short_title": "Duality of Corruption Criminal Act Regulation: A Comparative Analysis of the Elements of Crime\u2026",
-      "url": "https://doi.org/10.15575/jis.v6i4.59187",
-      "source": "Jurnal Iman dan Spiritualitas",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Big Data Analytics for Early Detection of Government Financial Corruption Indicators",
-      "short_title": "Big Data Analytics for Early Detection of Government Financial Corruption Indicators",
-      "url": "https://doi.org/10.21070/ijler.v22i1.1783",
-      "source": "Indonesian Journal of Law and Economics Review",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Government Audits of Municipal Corruption and Belief Updating: Experimental Evidence",
-      "short_title": "Government Audits of Municipal Corruption and Belief Updating: Experimental Evidence",
-      "url": "https://doi.org/10.1177/00104140261514042",
-      "source": "Comparative Political Studies",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Capital Gains or Pains? Capital Structure, Corruption, and Firm Performance in ASEAN Markets",
-      "short_title": "Capital Gains or Pains? Capital Structure, Corruption, and Firm Performance in ASEAN Markets",
-      "url": "https://doi.org/10.47836/ijeam.20.3.04",
-      "source": "International Journal of Economics and Management",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "The Authority of Village Heads in Managing Village Funds and the Potential for Corruption Offenses in the Era of Village Autonomy",
-      "short_title": "The Authority of Village Heads in Managing Village Funds and the Potential for Corruption Offe\u2026",
-      "url": "https://doi.org/10.58806/ijirme.2026.v5i12n02",
-      "source": "International Journal of Innovative Research in Multidisciplinary Education",
-      "published_at": "2026-12-07T00:00:00+00:00",
+      "published_at": "2026-12-10T04:05:37.136874+00:00",
       "sentiment": "negative"
     }
   ],
-  "nonprofit": [
-    {
-      "title": "Islamic Political Ethics and the Sustainability of Public Institutions: Reassessing Amanah, 'Adl and Shura in Contemporary Muslim Societies",
-      "short_title": "Islamic Political Ethics and the Sustainability of Public Institutions: Reassessing Amanah, 'A\u2026",
-      "url": "https://doi.org/10.58764/j.prwkl.2027.5.277",
-      "source": "Perwakilan: Journal of Good Governance, Diplomacy, Customary Institutionalization and Social Networks",
-      "published_at": "2027-01-05T00:00:00+00:00",
-      "sentiment": "negative"
-    }
-  ]
+  "nonprofit": []
 }
