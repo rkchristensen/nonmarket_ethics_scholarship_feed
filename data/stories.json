@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:05:38.155077+00:00",
+  "updated_at": "2026-12-11T06:33:14.303821+00:00",
   "government": [
     {
       "title": "Does digital government improve environmental governance efficiency?",
@@ -10,11 +10,51 @@
       "sentiment": "positive"
     },
     {
+      "title": "The Legal Foundations for the Evolving Role of Oversight Bodies in Combating Corruption in Iraq",
+      "short_title": "The Legal Foundations for the Evolving Role of Oversight Bodies in Combating Corruption in Iraq",
+      "url": "https://doi.org/10.61838/kman.isslp.564",
+      "source": "Interdisciplinary Studies in Society, Law, and Politics",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "The relationship between e-government development and corruption perceptions: a cross-country analytical study",
+      "short_title": "The relationship between e-government development and corruption perceptions: a cross-country\u2026",
+      "url": "https://doi.org/10.1504/eg.2027.10082391",
+      "source": "Electronic Government, an International Journal",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Evaluation of the Policymaking System and Institutions for Combating Administrative Corruption in Afghanistan during the Republican Period (2004\u20132021)",
+      "short_title": "Evaluation of the Policymaking System and Institutions for Combating Administrative Corruption\u2026",
+      "url": "https://doi.org/10.61838/jhrlp.383",
+      "source": "Journal of Historical Research, Law and Policy",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Prevention of Conflicts of Interest in Integrated Territorial Development in Moscow: Implementation of CSTO Anti-Corruption Standards in Urban Planning Zoning",
+      "short_title": "Prevention of Conflicts of Interest in Integrated Territorial Development in Moscow: Implement\u2026",
+      "url": "https://doi.org/10.18572/2500-0292-2026-4-9-14",
+      "source": "Town-Planning Law",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity Against SARS-CoV-2 Omicron: Booster Vaccination and Hybrid Immune Responses",
+      "short_title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity\u2026",
+      "url": "https://doi.org/10.58612/hs427",
+      "source": "Healthcare Studies",
+      "published_at": "2026-12-11T06:33:14.008847+00:00",
+      "sentiment": "positive"
+    },
+    {
       "title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bilan d\u2019une recherche immersive en Police Judiciaire fran\u00e7aise",
       "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0009",
       "source": "Gestion et management public",
-      "published_at": "2026-12-10T04:05:37.434819+00:00",
+      "published_at": "2026-12-11T06:33:12.354816+00:00",
       "sentiment": "negative"
     },
     {
@@ -22,7 +62,7 @@
       "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082535",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-10T04:05:37.137907+00:00",
+      "published_at": "2026-12-11T06:33:11.528238+00:00",
       "sentiment": "positive"
     },
     {
@@ -30,7 +70,7 @@
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-12-10T04:05:37.137812+00:00",
+      "published_at": "2026-12-11T06:33:11.528210+00:00",
       "sentiment": "positive"
     },
     {
@@ -38,7 +78,7 @@
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-10T04:05:37.137603+00:00",
+      "published_at": "2026-12-11T06:33:11.528150+00:00",
       "sentiment": "positive"
     },
     {
@@ -46,7 +86,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-10T04:05:37.137456+00:00",
+      "published_at": "2026-12-11T06:33:11.528105+00:00",
       "sentiment": "positive"
     },
     {
@@ -54,7 +94,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-10T04:05:37.137434+00:00",
+      "published_at": "2026-12-11T06:33:11.528099+00:00",
       "sentiment": "positive"
     },
     {
@@ -62,7 +102,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-10T04:05:37.137171+00:00",
+      "published_at": "2026-12-11T06:33:11.528018+00:00",
       "sentiment": "negative"
     },
     {
@@ -70,7 +110,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-10T04:05:37.137042+00:00",
+      "published_at": "2026-12-11T06:33:11.527982+00:00",
       "sentiment": "negative"
     },
     {
@@ -78,9 +118,82 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-10T04:05:37.136874+00:00",
+      "published_at": "2026-12-11T06:33:11.527919+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Growth Under Pressure: The Economic Consequences Of Corruption, Inflation, And Poverty In Indonesia",
+      "short_title": "Growth Under Pressure: The Economic Consequences Of Corruption, Inflation, And Poverty In Indo\u2026",
+      "url": "https://doi.org/10.33369/bicemba.3.2026.1337",
+      "source": "Bengkulu International Conference on Economics, Management, Business and Accounting (BICEMBA)",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Redefinition of Public Procurement of Goods and Services from the Perspectives of Breach of Contract (Wanprestasi) and Corruption",
+      "short_title": "Redefinition of Public Procurement of Goods and Services from the Perspectives of Breach of Co\u2026",
+      "url": "https://doi.org/10.62951/ijlcj.v3i4.1069",
+      "source": "International Journal of Law, Crime and Justice",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "A Critical Review of Corruption, Citizen Perceptions, and Local Governance in Nepal",
+      "short_title": "A Critical Review of Corruption, Citizen Perceptions, and Local Governance in Nepal",
+      "url": "https://doi.org/10.3126/rnjds.v9i1.102811",
+      "source": "Research Nepal Journal of Development Studies",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "E-Government Development and Corruption Control: A Comparative Study of Indonesia and the Philippines",
+      "short_title": "E-Government Development and Corruption Control: A Comparative Study of Indonesia and the Phil\u2026",
+      "url": "https://doi.org/10.64527/inspektorat.v2i2.120",
+      "source": "Jurnal Inspektorat",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Explainable artificial intelligence (XAI) in personalized nutritional for urban obese patients in Indonesia-Malaysia: an empirical investigation",
+      "short_title": "Explainable artificial intelligence (XAI) in personalized nutritional for urban obese patients\u2026",
+      "url": "https://doi.org/10.1007/s12208-026-00505-9",
+      "source": "International Review on Public and Nonprofit Marketing",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Common Law-Based Restorative Justice in Corruption Offences for State Loss Recovery in Indonesia: A Comparative Study of the United States, the United Kingdom, and New Zealand",
+      "short_title": "Common Law-Based Restorative Justice in Corruption Offences for State Loss Recovery in Indones\u2026",
+      "url": "https://doi.org/10.55809/tora.v12i3.782",
+      "source": "Jurnal Hukum to-ra : Hukum Untuk Mengatur dan Melindungi Masyarakat",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "LLM-Augmented NLP and Blockchain Enforcement for Procurement Corruption",
+      "short_title": "LLM-Augmented NLP and Blockchain Enforcement for Procurement Corruption",
+      "url": "https://doi.org/10.64527/inspektorat.v2i2.83",
+      "source": "Jurnal Inspektorat",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "A paradox theory perspective on mitigating corruption through digitalisation: Towards a theory of relational digital integrity",
+      "short_title": "A paradox theory perspective on mitigating corruption through digitalisation: Towards a theory\u2026",
+      "url": "https://doi.org/10.1177/00208523261512226",
+      "source": "International Review of Administrative Sciences",
+      "published_at": "2026-12-09T00:00:00+00:00",
       "sentiment": "negative"
     }
   ],
-  "nonprofit": []
+  "nonprofit": [
+    {
+      "title": "Explainable artificial intelligence (XAI) in personalized nutritional for urban obese patients in Indonesia-Malaysia: an empirical investigation",
+      "short_title": "Explainable artificial intelligence (XAI) in personalized nutritional for urban obese patients\u2026",
+      "url": "https://doi.org/10.1007/s12208-026-00505-9",
+      "source": "International Review on Public and Nonprofit Marketing",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "sentiment": "negative"
+    }
+  ]
 }
