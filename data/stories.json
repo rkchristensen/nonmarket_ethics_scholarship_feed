@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:30:28.179329+00:00",
+  "updated_at": "2026-12-13T05:11:24.785898+00:00",
   "government": [
     {
       "title": "Does digital government improve environmental governance efficiency?",
@@ -46,15 +46,7 @@
       "short_title": "AI Regulation and Its Social Impacts on Public Policy",
       "url": "https://doi.org/10.55737/rl.v5i1.26181",
       "source": "Regional Lens",
-      "published_at": "2026-12-12T06:30:28.131181+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity Against SARS-CoV-2 Omicron: Booster Vaccination and Hybrid Immune Responses",
-      "short_title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity\u2026",
-      "url": "https://doi.org/10.58612/hs427",
-      "source": "Healthcare Studies",
-      "published_at": "2026-12-12T06:30:27.926098+00:00",
+      "published_at": "2026-12-13T05:11:24.557937+00:00",
       "sentiment": "positive"
     },
     {
@@ -62,7 +54,7 @@
       "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0009",
       "source": "Gestion et management public",
-      "published_at": "2026-12-12T06:30:23.656738+00:00",
+      "published_at": "2026-12-13T05:11:21.482827+00:00",
       "sentiment": "negative"
     },
     {
@@ -70,7 +62,15 @@
       "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082535",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-12T06:30:22.814911+00:00",
+      "published_at": "2026-12-13T05:11:20.802150+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital governance approach",
+      "short_title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital go\u2026",
+      "url": "https://doi.org/10.1504/eg.2028.10082846",
+      "source": "Electronic Government, an International Journal",
+      "published_at": "2026-12-13T05:11:20.802114+00:00",
       "sentiment": "positive"
     },
     {
@@ -78,7 +78,7 @@
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-12-12T06:30:22.814857+00:00",
+      "published_at": "2026-12-13T05:11:20.802104+00:00",
       "sentiment": "positive"
     },
     {
@@ -86,7 +86,7 @@
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-12T06:30:22.814752+00:00",
+      "published_at": "2026-12-13T05:11:20.802030+00:00",
       "sentiment": "positive"
     },
     {
@@ -94,7 +94,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-12T06:30:22.814633+00:00",
+      "published_at": "2026-12-13T05:11:20.801966+00:00",
       "sentiment": "positive"
     },
     {
@@ -102,7 +102,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-12T06:30:22.814620+00:00",
+      "published_at": "2026-12-13T05:11:20.801958+00:00",
       "sentiment": "positive"
     },
     {
@@ -110,7 +110,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-12T06:30:22.814469+00:00",
+      "published_at": "2026-12-13T05:11:20.801822+00:00",
       "sentiment": "negative"
     },
     {
@@ -118,7 +118,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-12T06:30:22.814399+00:00",
+      "published_at": "2026-12-13T05:11:20.801770+00:00",
       "sentiment": "negative"
     },
     {
@@ -126,7 +126,23 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-12T06:30:22.814290+00:00",
+      "published_at": "2026-12-13T05:11:20.801690+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Bureaucratic Politics in the Governance of OHS Certification at the Ministry of Manpower: A Study of Power Relations in the 2025 Corruption Case",
+      "short_title": "Bureaucratic Politics in the Governance of OHS Certification at the Ministry of Manpower: A St\u2026",
+      "url": "https://doi.org/10.24815/gaspol.v7i2.4346",
+      "source": "Journal of Governance and Social Policy",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "The Decline of Institutional Integrity in Anti-Corruption Enforcement: Evidence from a Case Study of Legal Institutions",
+      "short_title": "The Decline of Institutional Integrity in Anti-Corruption Enforcement: Evidence from a Case St\u2026",
+      "url": "https://doi.org/10.15294/ulj.v12i2.63859",
+      "source": "Unnes Law Journal",
+      "published_at": "2026-12-12T00:00:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -152,49 +168,17 @@
       "source": "Revista Canaria de Administraci\u00f3n P\u00fablica",
       "published_at": "2026-12-11T00:00:00+00:00",
       "sentiment": "negative"
-    },
-    {
-      "title": "Democratization, informal bargaining, and institutionalized corruption in Somalia: Evidence from the Federal Government in Mogadishu",
-      "short_title": "Democratization, informal bargaining, and institutionalized corruption in Somalia: Evidence fr\u2026",
-      "url": "https://doi.org/10.3389/fpos.2026.1878934",
-      "source": "Frontiers in Political Science",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "American Women\u2019s Anti-Corruption Activism, 1830\u20131933",
-      "short_title": "American Women\u2019s Anti-Corruption Activism, 1830\u20131933",
-      "url": "https://doi.org/10.12797/adamericam.27.2026.27.01",
-      "source": "Ad Americam",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Corruption and Insecurity: Its Effects on Socio-Economic Development in Nigeria",
-      "short_title": "Corruption and Insecurity: Its Effects on Socio-Economic Development in Nigeria",
-      "url": "https://doi.org/10.68653/2rerm155",
-      "source": "Journal of Politics, Society and Development",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Hedonism and Corruption in Nigerian Politics: A Case Study of Impeached Governors in the Fourth Republic",
-      "short_title": "Hedonism and Corruption in Nigerian Politics: A Case Study of Impeached Governors in the Fourt\u2026",
-      "url": "https://doi.org/10.70382/hujisshr.v14i6.071",
-      "source": "Journal of Innovative Social Science and Humanities Research",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Growth Under Pressure: The Economic Consequences Of Corruption, Inflation, And Poverty In Indonesia",
-      "short_title": "Growth Under Pressure: The Economic Consequences Of Corruption, Inflation, And Poverty In Indo\u2026",
-      "url": "https://doi.org/10.33369/bicemba.3.2026.1337",
-      "source": "Bengkulu International Conference on Economics, Management, Business and Accounting (BICEMBA)",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "sentiment": "negative"
     }
   ],
   "nonprofit": [
+    {
+      "title": "Design and Development of a Web-Based Accounting Information System for Budget Planning and Fund Realization: Integrating Automated Budget Variance Monitoring and Financial Accountability in Nonprofit Organizations",
+      "short_title": "Design and Development of a Web-Based Accounting Information System for Budget Planning and Fu\u2026",
+      "url": "https://doi.org/10.56689/proceedings.v5i3.3319",
+      "source": "Proceedings",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "sentiment": "positive"
+    },
     {
       "title": "Donor Engagement Capability and the Measurement Paradox in a Nonprofit",
       "short_title": "Donor Engagement Capability and the Measurement Paradox in a Nonprofit",
@@ -204,60 +188,20 @@
       "sentiment": "negative"
     },
     {
+      "title": "Evaluating the Effectiveness of Financial Administration Information Systems in Nonprofit Organizations: A Case Study Framework for Jamiatul Huda Foundation, Garut, Indonesia",
+      "short_title": "Evaluating the Effectiveness of Financial Administration Information Systems in Nonprofit Orga\u2026",
+      "url": "https://doi.org/10.56689/proceedings.v5i3.3297",
+      "source": "Proceedings",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "sentiment": "positive"
+    },
+    {
       "title": "Design and Development of a Web-Based Accounting Information System for Financial Transaction Management in Nonprofit Organizations: A Case Study of Wahdatul Usroh Al-Haq Foundation, Indonesia",
       "short_title": "Design and Development of a Web-Based Accounting Information System for Financial Transaction\u2026",
       "url": "https://doi.org/10.56689/proceedings.v5i3.3280",
       "source": "Proceedings",
       "published_at": "2026-12-11T00:00:00+00:00",
       "sentiment": "positive"
-    },
-    {
-      "title": "Democratization, informal bargaining, and institutionalized corruption in Somalia: Evidence from the Federal Government in Mogadishu",
-      "short_title": "Democratization, informal bargaining, and institutionalized corruption in Somalia: Evidence fr\u2026",
-      "url": "https://doi.org/10.3389/fpos.2026.1878934",
-      "source": "Frontiers in Political Science",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "American Women\u2019s Anti-Corruption Activism, 1830\u20131933",
-      "short_title": "American Women\u2019s Anti-Corruption Activism, 1830\u20131933",
-      "url": "https://doi.org/10.12797/adamericam.27.2026.27.01",
-      "source": "Ad Americam",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Corruption and Insecurity: Its Effects on Socio-Economic Development in Nigeria",
-      "short_title": "Corruption and Insecurity: Its Effects on Socio-Economic Development in Nigeria",
-      "url": "https://doi.org/10.68653/2rerm155",
-      "source": "Journal of Politics, Society and Development",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Design and Development of a Web-Based Accounting Information System for Nonprofit Financial Management: Enhancing Transparency and Accountability at Jamiatul Huda Cisewu Foundation, Indonesia",
-      "short_title": "Design and Development of a Web-Based Accounting Information System for Nonprofit Financial Ma\u2026",
-      "url": "https://doi.org/10.56689/proceedings.v5i3.3281",
-      "source": "Proceedings",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Digital Transformation of Nonprofit Financial Management through a Microsoft Excel-Based Accounting System: A Case Study of Jamiatul Huda Cisewu Foundation, Indonesia",
-      "short_title": "Digital Transformation of Nonprofit Financial Management through a Microsoft Excel-Based Accou\u2026",
-      "url": "https://doi.org/10.56689/proceedings.v5i3.3277",
-      "source": "Proceedings",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Hedonism and Corruption in Nigerian Politics: A Case Study of Impeached Governors in the Fourth Republic",
-      "short_title": "Hedonism and Corruption in Nigerian Politics: A Case Study of Impeached Governors in the Fourt\u2026",
-      "url": "https://doi.org/10.70382/hujisshr.v14i6.071",
-      "source": "Journal of Innovative Social Science and Humanities Research",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
     }
   ]
 }
