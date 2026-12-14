@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T05:11:24.785898+00:00",
+  "updated_at": "2026-12-14T04:22:30.460301+00:00",
   "government": [
+    {
+      "title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbanization Coupling Coordination and Differentiated Governance in China\u2019s Shrinking Cities",
+      "short_title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbaniz\u2026",
+      "url": "https://doi.org/10.1061/jupddm.upeng-6603",
+      "source": "Journal of Urban Planning and Development",
+      "published_at": "2027-06-01T00:00:00+00:00",
+      "sentiment": "positive"
+    },
     {
       "title": "Does digital government improve environmental governance efficiency?",
       "short_title": "Does digital government improve environmental governance efficiency?",
@@ -46,7 +54,15 @@
       "short_title": "AI Regulation and Its Social Impacts on Public Policy",
       "url": "https://doi.org/10.55737/rl.v5i1.26181",
       "source": "Regional Lens",
-      "published_at": "2026-12-13T05:11:24.557937+00:00",
+      "published_at": "2026-12-14T04:22:25.325900+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity Against SARS-CoV-2 Omicron: Booster Vaccination and Hybrid Immune Responses",
+      "short_title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity\u2026",
+      "url": "https://doi.org/10.58612/hs427",
+      "source": "Healthcare Studies",
+      "published_at": "2026-12-14T04:22:21.451837+00:00",
       "sentiment": "positive"
     },
     {
@@ -54,7 +70,7 @@
       "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0009",
       "source": "Gestion et management public",
-      "published_at": "2026-12-13T05:11:21.482827+00:00",
+      "published_at": "2026-12-14T04:21:50.591555+00:00",
       "sentiment": "negative"
     },
     {
@@ -62,7 +78,7 @@
       "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082535",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-13T05:11:20.802150+00:00",
+      "published_at": "2026-12-14T04:21:45.683315+00:00",
       "sentiment": "positive"
     },
     {
@@ -70,7 +86,7 @@
       "short_title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital go\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082846",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-13T05:11:20.802114+00:00",
+      "published_at": "2026-12-14T04:21:45.683280+00:00",
       "sentiment": "positive"
     },
     {
@@ -78,7 +94,7 @@
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-12-13T05:11:20.802104+00:00",
+      "published_at": "2026-12-14T04:21:45.683270+00:00",
       "sentiment": "positive"
     },
     {
@@ -86,7 +102,7 @@
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-13T05:11:20.802030+00:00",
+      "published_at": "2026-12-14T04:21:45.683196+00:00",
       "sentiment": "positive"
     },
     {
@@ -94,7 +110,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-13T05:11:20.801966+00:00",
+      "published_at": "2026-12-14T04:21:45.683132+00:00",
       "sentiment": "positive"
     },
     {
@@ -102,7 +118,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-13T05:11:20.801958+00:00",
+      "published_at": "2026-12-14T04:21:45.683124+00:00",
       "sentiment": "positive"
     },
     {
@@ -110,7 +126,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-13T05:11:20.801822+00:00",
+      "published_at": "2026-12-14T04:21:45.683013+00:00",
       "sentiment": "negative"
     },
     {
@@ -118,7 +134,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-13T05:11:20.801770+00:00",
+      "published_at": "2026-12-14T04:21:45.682962+00:00",
       "sentiment": "negative"
     },
     {
@@ -126,7 +142,15 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-13T05:11:20.801690+00:00",
+      "published_at": "2026-12-14T04:21:45.682882+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Do National Identification (ID) Requirements Promote or Check Corruption?",
+      "short_title": "Do National Identification (ID) Requirements Promote or Check Corruption?",
+      "url": "https://doi.org/10.1177/10911421261513238",
+      "source": "Public Finance Review",
+      "published_at": "2026-12-13T00:00:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -152,25 +176,17 @@
       "source": "Public Choice",
       "published_at": "2026-12-11T00:00:00+00:00",
       "sentiment": "negative"
-    },
-    {
-      "title": "Judicial Discretion in Determining Whether to Impose the Maximum Sentence on Corruption Offenders: A Study of Decision Number 141/Pid.Sus-TPK/2024/PN Mdn",
-      "short_title": "Judicial Discretion in Determining Whether to Impose the Maximum Sentence on Corruption Offend\u2026",
-      "url": "https://doi.org/10.31289/mercatoria.v19i2.17995",
-      "source": "JURNAL MERCATORIA",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "La que se avecina en materia de integridad institucional: la prevenci\u00f3n de la corrupci\u00f3n en la Directiva (UE) 2026/1021",
-      "short_title": "La que se avecina en materia de integridad institucional: la prevenci\u00f3n de la corrupci\u00f3n en la\u2026",
-      "url": "https://doi.org/10.36151/rcap.m2.2026.2",
-      "source": "Revista Canaria de Administraci\u00f3n P\u00fablica",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "negative"
     }
   ],
   "nonprofit": [
+    {
+      "title": "Donor Data Management for Enhancing Administrative Effectiveness and Financial Accountability in Nonprofit Organizations: A Qualitative Case Study of Yayasan Darut Taubah Nusantara, Indonesia",
+      "short_title": "Donor Data Management for Enhancing Administrative Effectiveness and Financial Accountability\u2026",
+      "url": "https://doi.org/10.56689/proceedings.v5i3.3323",
+      "source": "Proceedings",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "sentiment": "negative"
+    },
     {
       "title": "Design and Development of a Web-Based Accounting Information System for Budget Planning and Fund Realization: Integrating Automated Budget Variance Monitoring and Financial Accountability in Nonprofit Organizations",
       "short_title": "Design and Development of a Web-Based Accounting Information System for Budget Planning and Fu\u2026",
@@ -191,14 +207,6 @@
       "title": "Evaluating the Effectiveness of Financial Administration Information Systems in Nonprofit Organizations: A Case Study Framework for Jamiatul Huda Foundation, Garut, Indonesia",
       "short_title": "Evaluating the Effectiveness of Financial Administration Information Systems in Nonprofit Orga\u2026",
       "url": "https://doi.org/10.56689/proceedings.v5i3.3297",
-      "source": "Proceedings",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Design and Development of a Web-Based Accounting Information System for Financial Transaction Management in Nonprofit Organizations: A Case Study of Wahdatul Usroh Al-Haq Foundation, Indonesia",
-      "short_title": "Design and Development of a Web-Based Accounting Information System for Financial Transaction\u2026",
-      "url": "https://doi.org/10.56689/proceedings.v5i3.3280",
       "source": "Proceedings",
       "published_at": "2026-12-11T00:00:00+00:00",
       "sentiment": "positive"
