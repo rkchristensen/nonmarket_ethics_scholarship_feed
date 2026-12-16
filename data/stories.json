@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:32:00.079023+00:00",
+  "updated_at": "2026-12-16T21:41:33.112158+00:00",
   "government": [
     {
       "title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbanization Coupling Coordination and Differentiated Governance in China\u2019s Shrinking Cities",
@@ -58,11 +58,27 @@
       "sentiment": "negative"
     },
     {
+      "title": "Anti-Corruption Expertise of Local Normative Acts: International and National Aspects",
+      "short_title": "Anti-Corruption Expertise of Local Normative Acts: International and National Aspects",
+      "url": "https://doi.org/10.18572/1812-3910-2026-4-22-25",
+      "source": "Public International and Private International Law",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Hybrid Challenges and Threats: A Review of the Scientific and Practical Guide (Monograph) \u201cAnti- Corruption Legislation: Trends and Development Prospects\u201d",
+      "short_title": "Hybrid Challenges and Threats: A Review of the Scientific and Practical Guide (Monograph) \u201cAnt\u2026",
+      "url": "https://doi.org/10.18572/1812-3910-2026-4-48-50",
+      "source": "Public International and Private International Law",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
       "title": "AI Regulation and Its Social Impacts on Public Policy",
       "short_title": "AI Regulation and Its Social Impacts on Public Policy",
       "url": "https://doi.org/10.55737/rl.v5i1.26181",
       "source": "Regional Lens",
-      "published_at": "2026-12-16T06:31:55.716797+00:00",
+      "published_at": "2026-12-16T21:41:29.260342+00:00",
       "sentiment": "positive"
     },
     {
@@ -70,7 +86,7 @@
       "short_title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity\u2026",
       "url": "https://doi.org/10.58612/hs427",
       "source": "Healthcare Studies",
-      "published_at": "2026-12-16T06:31:51.733134+00:00",
+      "published_at": "2026-12-16T21:41:26.869395+00:00",
       "sentiment": "positive"
     },
     {
@@ -78,7 +94,7 @@
       "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0009",
       "source": "Gestion et management public",
-      "published_at": "2026-12-16T06:31:24.234262+00:00",
+      "published_at": "2026-12-16T21:41:13.427736+00:00",
       "sentiment": "negative"
     },
     {
@@ -86,7 +102,7 @@
       "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082535",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-16T06:31:20.835951+00:00",
+      "published_at": "2026-12-16T21:41:11.451507+00:00",
       "sentiment": "positive"
     },
     {
@@ -94,7 +110,7 @@
       "short_title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital go\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082846",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-16T06:31:20.835920+00:00",
+      "published_at": "2026-12-16T21:41:11.451457+00:00",
       "sentiment": "positive"
     },
     {
@@ -102,7 +118,7 @@
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-12-16T06:31:20.835912+00:00",
+      "published_at": "2026-12-16T21:41:11.451444+00:00",
       "sentiment": "positive"
     },
     {
@@ -110,7 +126,7 @@
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-16T06:31:20.835849+00:00",
+      "published_at": "2026-12-16T21:41:11.451338+00:00",
       "sentiment": "positive"
     },
     {
@@ -118,7 +134,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-16T06:31:20.835793+00:00",
+      "published_at": "2026-12-16T21:41:11.451255+00:00",
       "sentiment": "positive"
     },
     {
@@ -126,7 +142,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-16T06:31:20.835786+00:00",
+      "published_at": "2026-12-16T21:41:11.451243+00:00",
       "sentiment": "positive"
     },
     {
@@ -134,7 +150,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-16T06:31:20.835693+00:00",
+      "published_at": "2026-12-16T21:41:11.451098+00:00",
       "sentiment": "negative"
     },
     {
@@ -142,7 +158,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-16T06:31:20.835650+00:00",
+      "published_at": "2026-12-16T21:41:11.451017+00:00",
       "sentiment": "negative"
     },
     {
@@ -150,7 +166,7 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-16T06:31:20.835570+00:00",
+      "published_at": "2026-12-16T21:41:11.450920+00:00",
       "sentiment": "negative"
     },
     {
@@ -158,6 +174,30 @@
       "short_title": "Appraising the role of the Fourth Industrial Revolution in mitigating corruption in Nigeria's\u2026",
       "url": "https://doi.org/10.1108/ecam-05-2026-0812",
       "source": "Engineering, Construction and Architectural Management",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Foreign direct investment and corruption in shaping economic growth",
+      "short_title": "Foreign direct investment and corruption in shaping economic growth",
+      "url": "https://doi.org/10.17979/ejge.2026.15.2.11931",
+      "source": "European Journal of Government and Economics",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "CORRUPTION, FINANCIAL MISMANAGEMENT AND BUDGETARY PROCESS EFFECTIVENESS AMONG KWARA STATE LOCAL GOVERNMENTS",
+      "short_title": "CORRUPTION, FINANCIAL MISMANAGEMENT AND BUDGETARY PROCESS EFFECTIVENESS AMONG KWARA STATE LOCA\u2026",
+      "url": "https://doi.org/10.63725/majaf.v7.i2.31",
+      "source": "Malete Journal of Accounting and Finance",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Anti-Corruption and Service Quality Perceptions in Public Maritime Education: A Panel Analysis of Program-Level Perception Indices at STIP Jakarta",
+      "short_title": "Anti-Corruption and Service Quality Perceptions in Public Maritime Education: A Panel Analysis\u2026",
+      "url": "https://doi.org/10.70716/ecoma.v4i4.770",
+      "source": "Journal of Economics and Management",
       "published_at": "2026-12-16T00:00:00+00:00",
       "sentiment": "negative"
     },
@@ -184,33 +224,25 @@
       "source": "Public administration and state security aspects",
       "published_at": "2026-12-15T00:00:00+00:00",
       "sentiment": "negative"
-    },
-    {
-      "title": "Can Voluntary Corporate Transparency Curb Corruption? Community-Level Evidence from Oil and Gas Fields in Africa",
-      "short_title": "Can Voluntary Corporate Transparency Curb Corruption? Community-Level Evidence from Oil and Ga\u2026",
-      "url": "https://doi.org/10.1287/orsc.2025.20487",
-      "source": "Organization Science",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "What makes an anti-corruption communication campaign work?",
-      "short_title": "What makes an anti-corruption communication campaign work?",
-      "url": "https://doi.org/10.38146/bsz-ajia.2026.v74.i11.pp3407-3425",
-      "source": "Bel\u00fcgyi Szemle",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Interview with C K CHEUNG, Secretary-General of the International Association of Anti-Corruption Authorities (IAACA)",
-      "short_title": "Interview with C K CHEUNG, Secretary-General of the International Association of Anti-Corrupti\u2026",
-      "url": "https://doi.org/10.38146/bsz-ajia.2026.v74.i11.pp3219-3228",
-      "source": "Bel\u00fcgyi Szemle",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "sentiment": "negative"
     }
   ],
   "nonprofit": [
+    {
+      "title": "The corruption in Roma NGOs and Romani identity",
+      "short_title": "The corruption in Roma NGOs and Romani identity",
+      "url": "https://doi.org/10.3828/rost.2026.15",
+      "source": "Romani Studies",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Pricing Policy of Nonprofit Healthcare Institutions in a Quasi-Market Environment",
+      "short_title": "Pricing Policy of Nonprofit Healthcare Institutions in a Quasi-Market Environment",
+      "url": "https://doi.org/10.31617/1.sf.2786-7986.2026.170.26",
+      "source": "Scientia fructuosa",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "sentiment": "positive"
+    },
     {
       "title": "Design and Development of an Integrated Web-Based Cash Cycle Accounting Information System for Enhancing Financial Transparency, Internal Control, and Nonprofit Accountability: A Case Study of Mutiara Tauhid Foundation, Indonesia",
       "short_title": "Design and Development of an Integrated Web-Based Cash Cycle Accounting Information System for\u2026",
@@ -226,38 +258,6 @@
       "source": "International Review on Public and Nonprofit Marketing",
       "published_at": "2026-12-15T00:00:00+00:00",
       "sentiment": "positive"
-    },
-    {
-      "title": "IMPROVING THE ORGANIZATIONAL AND ECONOMIC MECHANISM OF PROCUREMENT MANAGEMENT OF NONPROFIT ORGANIZATIONS IN UKRAINE IN A BANI ENVIRONMENT",
-      "short_title": "IMPROVING THE ORGANIZATIONAL AND ECONOMIC MECHANISM OF PROCUREMENT MANAGEMENT OF NONPROFIT ORG\u2026",
-      "url": "https://doi.org/10.32782/2521-666x/2026-96-30",
-      "source": "Scientific opinion: Economics and Management",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Can Voluntary Corporate Transparency Curb Corruption? Community-Level Evidence from Oil and Gas Fields in Africa",
-      "short_title": "Can Voluntary Corporate Transparency Curb Corruption? Community-Level Evidence from Oil and Ga\u2026",
-      "url": "https://doi.org/10.1287/orsc.2025.20487",
-      "source": "Organization Science",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "What makes an anti-corruption communication campaign work?",
-      "short_title": "What makes an anti-corruption communication campaign work?",
-      "url": "https://doi.org/10.38146/bsz-ajia.2026.v74.i11.pp3407-3425",
-      "source": "Bel\u00fcgyi Szemle",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Mapping the Conceptual Landscape of Volunteer Management and Retention in Nonprofit Organizations: A Bibliometric Analysis",
-      "short_title": "Mapping the Conceptual Landscape of Volunteer Management and Retention in Nonprofit Organizati\u2026",
-      "url": "https://doi.org/10.26418/ejme.v14isi.105786",
-      "source": "Equator Journal of Management and Entrepreneurship (EJME)",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "sentiment": "negative"
     }
   ]
 }
