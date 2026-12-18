@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:23:49.981366+00:00",
+  "updated_at": "2026-12-18T18:04:37.019064+00:00",
   "government": [
     {
       "title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbanization Coupling Coordination and Differentiated Governance in China\u2019s Shrinking Cities",
@@ -16,6 +16,14 @@
       "source": "Environmental Impact Assessment Review",
       "published_at": "2027-03-01T00:00:00+00:00",
       "sentiment": "positive"
+    },
+    {
+      "title": "One Angry Man: Directorial Vision and Public Corruption in the Films of Sidney Lumet",
+      "short_title": "One Angry Man: Directorial Vision and Public Corruption in the Films of Sidney Lumet",
+      "url": "https://doi.org/10.5406/19346018.79.1.04",
+      "source": "Journal of Film and Video",
+      "published_at": "2027-03-01T00:00:00+00:00",
+      "sentiment": "negative"
     },
     {
       "title": "The Legal Foundations for the Evolving Role of Oversight Bodies in Combating Corruption in Iraq",
@@ -86,7 +94,7 @@
       "short_title": "AI Regulation and Its Social Impacts on Public Policy",
       "url": "https://doi.org/10.55737/rl.v5i1.26181",
       "source": "Regional Lens",
-      "published_at": "2026-12-17T18:23:47.659443+00:00",
+      "published_at": "2026-12-18T18:04:35.735595+00:00",
       "sentiment": "positive"
     },
     {
@@ -94,7 +102,7 @@
       "short_title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity\u2026",
       "url": "https://doi.org/10.58612/hs427",
       "source": "Healthcare Studies",
-      "published_at": "2026-12-17T18:23:46.121934+00:00",
+      "published_at": "2026-12-18T18:04:34.012662+00:00",
       "sentiment": "positive"
     },
     {
@@ -102,7 +110,7 @@
       "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0009",
       "source": "Gestion et management public",
-      "published_at": "2026-12-17T18:23:35.105225+00:00",
+      "published_at": "2026-12-18T18:04:21.909605+00:00",
       "sentiment": "negative"
     },
     {
@@ -110,7 +118,7 @@
       "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082535",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-17T18:23:32.625086+00:00",
+      "published_at": "2026-12-18T18:04:20.081841+00:00",
       "sentiment": "positive"
     },
     {
@@ -118,7 +126,7 @@
       "short_title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital go\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082846",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-17T18:23:32.625050+00:00",
+      "published_at": "2026-12-18T18:04:20.081774+00:00",
       "sentiment": "positive"
     },
     {
@@ -126,7 +134,7 @@
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-12-17T18:23:32.625041+00:00",
+      "published_at": "2026-12-18T18:04:20.081760+00:00",
       "sentiment": "positive"
     },
     {
@@ -134,7 +142,7 @@
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-17T18:23:32.624961+00:00",
+      "published_at": "2026-12-18T18:04:20.081651+00:00",
       "sentiment": "positive"
     },
     {
@@ -142,7 +150,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-17T18:23:32.624897+00:00",
+      "published_at": "2026-12-18T18:04:20.081555+00:00",
       "sentiment": "positive"
     },
     {
@@ -150,7 +158,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-17T18:23:32.624888+00:00",
+      "published_at": "2026-12-18T18:04:20.081542+00:00",
       "sentiment": "positive"
     },
     {
@@ -158,7 +166,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-17T18:23:32.624766+00:00",
+      "published_at": "2026-12-18T18:04:20.081384+00:00",
       "sentiment": "negative"
     },
     {
@@ -166,7 +174,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-17T18:23:32.624714+00:00",
+      "published_at": "2026-12-18T18:04:20.081304+00:00",
       "sentiment": "negative"
     },
     {
@@ -174,7 +182,39 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-17T18:23:32.624633+00:00",
+      "published_at": "2026-12-18T18:04:20.081195+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Electoral Participation and Anti-Corruption Accountability in Nigeria\u2019s Fourth Republic: Implications for Democratic Governance",
+      "short_title": "Electoral Participation and Anti-Corruption Accountability in Nigeria\u2019s Fourth Republic: Impli\u2026",
+      "url": "https://doi.org/10.68096/ekxzz780",
+      "source": "TIDS Journal of Development",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "The Devil Wears Batakari Corruption in High Places in Ghana: Political Patronage, Institutional Complicity, Public Procurement and the Crisis of Accountability",
+      "short_title": "The Devil Wears Batakari Corruption in High Places in Ghana: Political Patronage, Institutiona\u2026",
+      "url": "https://doi.org/10.58806/ijiissh.2026.v3i12n14",
+      "source": "International Journal of innovative inventions in Social Science and Humanities",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Disclosure of information about the income and assets of certain categories of persons for combating corruption in Russia: a constitutional-legal study",
+      "short_title": "Disclosure of information about the income and assets of certain categories of persons for com\u2026",
+      "url": "https://doi.org/10.21202/2782-2923.2026.4.849-869",
+      "source": "Russian Journal of Economics and Law",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Reconstructing Anti-Corruption Legal Policy after the New Criminal Code through Pancasila-Based Harmonization",
+      "short_title": "Reconstructing Anti-Corruption Legal Policy after the New Criminal Code through Pancasila-Base\u2026",
+      "url": "https://doi.org/10.15294/ijpgc.v6i1.64467",
+      "source": "Indonesian Journal of Pancasila &amp; Global Constitutionalism",
+      "published_at": "2026-12-18T00:00:00+00:00",
       "sentiment": "negative"
     },
     {
@@ -184,62 +224,6 @@
       "source": "Voluntas: International Journal of Voluntary and Nonprofit Organizations",
       "published_at": "2026-12-17T00:00:00+00:00",
       "sentiment": "positive"
-    },
-    {
-      "title": "Institutional integrity and corruption prevention in the European Union: towards a new European model of public governance",
-      "short_title": "Institutional integrity and corruption prevention in the European Union: towards a new Europea\u2026",
-      "url": "https://doi.org/10.15304/epc.50.11549",
-      "source": "Estudios Penales y Criminol\u00f3gicos",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Legitimacy Challenges and Managerial Responses in Food Banks: A Systematic Literature Review",
-      "short_title": "Legitimacy Challenges and Managerial Responses in Food Banks: A Systematic Literature Review",
-      "url": "https://doi.org/10.1017/s0957876526001208",
-      "source": "Voluntas: International Journal of Voluntary and Nonprofit Organizations",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Investigative instruments in Directive (EU) 2026/1021 on combating corruption: a critical analysis of the cooperation model and the special evidence-gathering measures",
-      "short_title": "Investigative instruments in Directive (EU) 2026/1021 on combating corruption: a critical anal\u2026",
-      "url": "https://doi.org/10.15304/epc.50.11556",
-      "source": "Estudios Penales y Criminol\u00f3gicos",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Embedded Innovation: A Configurational Analysis of Contextually Grounded Anti-Corruption Strategies",
-      "short_title": "Embedded Innovation: A Configurational Analysis of Contextually Grounded Anti-Corruption Strat\u2026",
-      "url": "https://doi.org/10.1080/15309576.2026.2779204",
-      "source": "Public Performance &amp; Management Review",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Historical Prerequisites of Contemporary Anti-Corruption Policy in China and Japan",
-      "short_title": "Historical Prerequisites of Contemporary Anti-Corruption Policy in China and Japan",
-      "url": "https://doi.org/10.24158/fik.2026.11.43",
-      "source": "\u041e\u0431\u0449\u0435\u0441\u0442\u0432\u043e: \u0444\u0438\u043b\u043e\u0441\u043e\u0444\u0438\u044f, \u0438\u0441\u0442\u043e\u0440\u0438\u044f, \u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Appraising the role of the Fourth Industrial Revolution in mitigating corruption in Nigeria's infrastructure to achieve the sustainable development goals",
-      "short_title": "Appraising the role of the Fourth Industrial Revolution in mitigating corruption in Nigeria's\u2026",
-      "url": "https://doi.org/10.1108/ecam-05-2026-0812",
-      "source": "Engineering, Construction and Architectural Management",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Foreign direct investment and corruption in shaping economic growth",
-      "short_title": "Foreign direct investment and corruption in shaping economic growth",
-      "url": "https://doi.org/10.17979/ejge.2026.15.2.11931",
-      "source": "European Journal of Government and Economics",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "sentiment": "negative"
     }
   ],
   "nonprofit": [
@@ -247,22 +231,6 @@
       "title": "\u201cPollution Has Nowhere to Hide\u201d: How Environmental Nonprofits Convert Taiwan\u2019s Carbon Disclosures into Civic Pressure",
       "short_title": "\u201cPollution Has Nowhere to Hide\u201d: How Environmental Nonprofits Convert Taiwan\u2019s Carbon Disclosu\u2026",
       "url": "https://doi.org/10.1017/s0957876526001233",
-      "source": "Voluntas: International Journal of Voluntary and Nonprofit Organizations",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Design and Evaluation of a Web-Based Fixed Asset Accounting Information System for Depreciation and Nonprofit Accountability: A Case Study of Jamiatul Huda Cisewu Foundation",
-      "short_title": "Design and Evaluation of a Web-Based Fixed Asset Accounting Information System for Depreciatio\u2026",
-      "url": "https://doi.org/10.56689/proceedings.v5i3.3383",
-      "source": "Proceedings",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Legitimacy Challenges and Managerial Responses in Food Banks: A Systematic Literature Review",
-      "short_title": "Legitimacy Challenges and Managerial Responses in Food Banks: A Systematic Literature Review",
-      "url": "https://doi.org/10.1017/s0957876526001208",
       "source": "Voluntas: International Journal of Voluntary and Nonprofit Organizations",
       "published_at": "2026-12-17T00:00:00+00:00",
       "sentiment": "positive"
