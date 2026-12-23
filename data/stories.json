@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:54:48.972982+00:00",
+  "updated_at": "2026-12-23T19:34:41.795918+00:00",
   "government": [
     {
       "title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbanization Coupling Coordination and Differentiated Governance in China\u2019s Shrinking Cities",
@@ -8,6 +8,14 @@
       "source": "Journal of Urban Planning and Development",
       "published_at": "2027-06-01T00:00:00+00:00",
       "sentiment": "positive"
+    },
+    {
+      "title": "Linking Professional Emotions to Legal Crises: A Framework Approach for Mitigating Construction Corruption among Residential Project Professionals",
+      "short_title": "Linking Professional Emotions to Legal Crises: A Framework Approach for Mitigating Constructio\u2026",
+      "url": "https://doi.org/10.1061/jladah.ladr-1709",
+      "source": "Journal of Legal Affairs and Dispute Resolution in Engineering and Construction",
+      "published_at": "2027-05-01T00:00:00+00:00",
+      "sentiment": "negative"
     },
     {
       "title": "Does digital government improve environmental governance efficiency?",
@@ -106,27 +114,11 @@
       "sentiment": "negative"
     },
     {
-      "title": "Corruption risks in the field of child protection in Ukraine: state and minimization mechanisms",
-      "short_title": "Corruption risks in the field of child protection in Ukraine: state and minimization mechanisms",
-      "url": "https://doi.org/10.23939/law2026.52.014",
-      "source": "Visnik Nacional\u2019nogo universitetu \u00abLvivska politehnika\u00bb. Seria: Uridicni nauki",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Corruption as a systemic threat to the principles of the rule of law: theoretical and legal dimension",
-      "short_title": "Corruption as a systemic threat to the principles of the rule of law: theoretical and legal di\u2026",
-      "url": "https://doi.org/10.23939/law2026.52.288",
-      "source": "Visnik Nacional\u2019nogo universitetu \u00abLvivska politehnika\u00bb. Seria: Uridicni nauki",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
       "title": "AI Regulation and Its Social Impacts on Public Policy",
       "short_title": "AI Regulation and Its Social Impacts on Public Policy",
       "url": "https://doi.org/10.55737/rl.v5i1.26181",
       "source": "Regional Lens",
-      "published_at": "2026-12-22T19:54:42.597294+00:00",
+      "published_at": "2026-12-23T19:34:36.267370+00:00",
       "sentiment": "positive"
     },
     {
@@ -134,7 +126,7 @@
       "short_title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity\u2026",
       "url": "https://doi.org/10.58612/hs427",
       "source": "Healthcare Studies",
-      "published_at": "2026-12-22T19:54:38.325761+00:00",
+      "published_at": "2026-12-23T19:34:31.828723+00:00",
       "sentiment": "positive"
     },
     {
@@ -142,7 +134,7 @@
       "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0009",
       "source": "Gestion et management public",
-      "published_at": "2026-12-22T19:54:13.625438+00:00",
+      "published_at": "2026-12-23T19:34:01.518278+00:00",
       "sentiment": "negative"
     },
     {
@@ -150,7 +142,7 @@
       "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082535",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-22T19:54:10.245672+00:00",
+      "published_at": "2026-12-23T19:33:57.109774+00:00",
       "sentiment": "positive"
     },
     {
@@ -158,7 +150,7 @@
       "short_title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital go\u2026",
       "url": "https://doi.org/10.1504/eg.2028.10082846",
       "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-22T19:54:10.245629+00:00",
+      "published_at": "2026-12-23T19:33:57.109715+00:00",
       "sentiment": "positive"
     },
     {
@@ -166,7 +158,7 @@
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-12-22T19:54:10.245611+00:00",
+      "published_at": "2026-12-23T19:33:57.109703+00:00",
       "sentiment": "positive"
     },
     {
@@ -174,7 +166,7 @@
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-22T19:54:10.245543+00:00",
+      "published_at": "2026-12-23T19:33:57.109610+00:00",
       "sentiment": "positive"
     },
     {
@@ -182,7 +174,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-22T19:54:10.245485+00:00",
+      "published_at": "2026-12-23T19:33:57.109532+00:00",
       "sentiment": "positive"
     },
     {
@@ -190,7 +182,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-22T19:54:10.245477+00:00",
+      "published_at": "2026-12-23T19:33:57.109521+00:00",
       "sentiment": "positive"
     },
     {
@@ -198,7 +190,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-22T19:54:10.245380+00:00",
+      "published_at": "2026-12-23T19:33:57.109386+00:00",
       "sentiment": "negative"
     },
     {
@@ -206,7 +198,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-22T19:54:10.245335+00:00",
+      "published_at": "2026-12-23T19:33:57.109323+00:00",
       "sentiment": "negative"
     },
     {
@@ -214,31 +206,23 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-22T19:54:10.245262+00:00",
+      "published_at": "2026-12-23T19:33:57.109226+00:00",
       "sentiment": "negative"
     },
     {
-      "title": "RETRACTED: Water supply as a public enterprise: Decentralisation and corruption",
-      "short_title": "RETRACTED: Water supply as a public enterprise: Decentralisation and corruption",
-      "url": "https://doi.org/10.21571/pe.2026.ret.001",
-      "source": "Public Enterprise",
-      "published_at": "2026-12-22T00:00:00+00:00",
+      "title": "Public Leadership Capacity for Strengthening Village Fund Management Accountability and Corruption Prevention in Gowa Regency Indonesia",
+      "short_title": "Public Leadership Capacity for Strengthening Village Fund Management Accountability and Corrup\u2026",
+      "url": "https://doi.org/10.12688/f1000research.194650.1",
+      "source": "F1000Research",
+      "published_at": "2026-12-23T00:00:00+00:00",
       "sentiment": "negative"
     },
     {
-      "title": "The Impact Of Corruption On Local Government Performance In Uganda: A Case Study Of Mpara Town Council In Kyegegwa District",
-      "short_title": "The Impact Of Corruption On Local Government Performance In Uganda: A Case Study Of Mpara Town\u2026",
-      "url": "https://doi.org/10.68598/mjamr.2243",
-      "source": "Metropolitan Journal of Academic Multidisciplinary Research",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "The Pancasila Test as a Control Value for the Legal Politics of Corruption Eradication in Indonesia",
-      "short_title": "The Pancasila Test as a Control Value for the Legal Politics of Corruption Eradication in Indo\u2026",
-      "url": "https://doi.org/10.38035/gijlss.v4i5.1308",
-      "source": "Greenation International Journal of Law and Social Sciences",
-      "published_at": "2026-12-22T00:00:00+00:00",
+      "title": "Corruption risks in the field of child protection in Ukraine: state and minimization mechanisms",
+      "short_title": "Corruption risks in the field of child protection in Ukraine: state and minimization mechanisms",
+      "url": "https://doi.org/10.23939/law2026.52.014",
+      "source": "Visnik Nacional\u2019nogo universitetu \u00abLvivska politehnika\u00bb. Seria: Uridicni nauki",
+      "published_at": "2026-12-23T00:00:00+00:00",
       "sentiment": "negative"
     }
   ],
@@ -257,14 +241,6 @@
       "url": "https://doi.org/10.23939/law2026.52.014",
       "source": "Visnik Nacional\u2019nogo universitetu \u00abLvivska politehnika\u00bb. Seria: Uridicni nauki",
       "published_at": "2026-12-23T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "The Pancasila Test as a Control Value for the Legal Politics of Corruption Eradication in Indonesia",
-      "short_title": "The Pancasila Test as a Control Value for the Legal Politics of Corruption Eradication in Indo\u2026",
-      "url": "https://doi.org/10.38035/gijlss.v4i5.1308",
-      "source": "Greenation International Journal of Law and Social Sciences",
-      "published_at": "2026-12-22T00:00:00+00:00",
       "sentiment": "negative"
     }
   ]
