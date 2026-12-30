@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:46:16.982693+00:00",
+  "updated_at": "2026-12-30T20:12:40.872522+00:00",
   "government": [
     {
       "title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbanization Coupling Coordination and Differentiated Governance in China\u2019s Shrinking Cities",
@@ -82,6 +82,118 @@
       "sentiment": "negative"
     },
     {
+      "title": "AI Regulation and Its Social Impacts on Public Policy",
+      "short_title": "AI Regulation and Its Social Impacts on Public Policy",
+      "url": "https://doi.org/10.55737/rl.v5i1.26181",
+      "source": "Regional Lens",
+      "published_at": "2026-12-30T20:12:38.604633+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity Against SARS-CoV-2 Omicron: Booster Vaccination and Hybrid Immune Responses",
+      "short_title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity\u2026",
+      "url": "https://doi.org/10.58612/hs427",
+      "source": "Healthcare Studies",
+      "published_at": "2026-12-30T20:12:36.134364+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bilan d\u2019une recherche immersive en Police Judiciaire fran\u00e7aise",
+      "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
+      "url": "https://doi.org/10.3917/gmp.pr1.0009",
+      "source": "Gestion et management public",
+      "published_at": "2026-12-30T20:12:21.238782+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "A blockchain-based digital governance framework for public subsidy reform: a design science approach",
+      "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
+      "url": "https://doi.org/10.1504/eg.2028.10082535",
+      "source": "Electronic Government, an International Journal",
+      "published_at": "2026-12-30T20:12:19.337983+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital governance approach",
+      "short_title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital go\u2026",
+      "url": "https://doi.org/10.1504/eg.2028.10082846",
+      "source": "Electronic Government, an International Journal",
+      "published_at": "2026-12-30T20:12:19.337930+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
+      "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
+      "url": "https://doi.org/10.53558/wsmtdy02",
+      "source": "Maine Policy Review",
+      "published_at": "2026-12-30T20:12:19.337918+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Data Science as a Catalyst for Audit Transformation",
+      "short_title": "Data Science as a Catalyst for Audit Transformation",
+      "url": "https://doi.org/10.56251/clyp9463",
+      "source": "International Journal of Government Auditing",
+      "published_at": "2026-12-30T20:12:19.337830+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
+      "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
+      "url": "https://doi.org/10.56251/tydf1981",
+      "source": "International Journal of Government Auditing",
+      "published_at": "2026-12-30T20:12:19.337754+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Killer Robots \u2013 A Case for SAIs",
+      "short_title": "Killer Robots \u2013 A Case for SAIs",
+      "url": "https://doi.org/10.56251/ojyp9121",
+      "source": "International Journal of Government Auditing",
+      "published_at": "2026-12-30T20:12:19.337744+00:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "The dark side of public service motivation : Analysis of noble cause corruption based on the Lebanese case",
+      "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
+      "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
+      "source": "Gestion et management public",
+      "published_at": "2026-12-30T20:12:19.337613+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause noble \u00e0 partir du cas libanais",
+      "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
+      "url": "https://doi.org/10.3917/gmp.pr1.0018",
+      "source": "Gestion et management public",
+      "published_at": "2026-12-30T20:12:19.337551+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Market Failure or Government Failure? A Response to Jaworski",
+      "short_title": "Market Failure or Government Failure? A Response to Jaworski",
+      "url": "https://doi.org/10.12747/bejr2013.01.08",
+      "source": "Business Ethics Journal Review",
+      "published_at": "2026-12-30T20:12:19.337458+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "A Modern View of the Anti-Corruption Principles of the State Agency for Reserve Management of Ukraine in the Field of Ensuring the Humanitarian and Social Needs of the Population",
+      "short_title": "A Modern View of the Anti-Corruption Principles of the State Agency for Reserve Management of\u2026",
+      "url": "https://doi.org/10.31359/1993-0909.2026.33.4.196",
+      "source": "Journal of the National Academy of Legal Sciences of Ukraine",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Survey Evidence on Corruption Perceptions in Karakalpakstan and Its Implications for Transitional Societies",
+      "short_title": "Survey Evidence on Corruption Perceptions in Karakalpakstan and Its Implications for Transitio\u2026",
+      "url": "https://doi.org/10.63954/v6b38n11",
+      "source": "Wah Academia Journal of Social Sciences",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
       "title": "Institutional Confidence and Its Discontents: Corruption, Economic Evaluation, and EU Legitimacy Anchoring in the Western Balkans",
       "short_title": "Institutional Confidence and Its Discontents: Corruption, Economic Evaluation, and EU Legitima\u2026",
       "url": "https://doi.org/10.31410/balkans.jetss.2026.9.2.27-36",
@@ -98,123 +210,27 @@
       "sentiment": "negative"
     },
     {
-      "title": "AI Regulation and Its Social Impacts on Public Policy",
-      "short_title": "AI Regulation and Its Social Impacts on Public Policy",
-      "url": "https://doi.org/10.55737/rl.v5i1.26181",
-      "source": "Regional Lens",
-      "published_at": "2026-12-29T20:46:14.043666+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity Against SARS-CoV-2 Omicron: Booster Vaccination and Hybrid Immune Responses",
-      "short_title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity\u2026",
-      "url": "https://doi.org/10.58612/hs427",
-      "source": "Healthcare Studies",
-      "published_at": "2026-12-29T20:46:08.133555+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bilan d\u2019une recherche immersive en Police Judiciaire fran\u00e7aise",
-      "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
-      "url": "https://doi.org/10.3917/gmp.pr1.0009",
-      "source": "Gestion et management public",
-      "published_at": "2026-12-29T20:45:35.981928+00:00",
+      "title": "From Internal Cleansing to Comprehensive Reform: Reconstructing Anti-Corruption Legal Culture for POLRI Renewal",
+      "short_title": "From Internal Cleansing to Comprehensive Reform: Reconstructing Anti-Corruption Legal Culture\u2026",
+      "url": "https://doi.org/10.55047/polri.v6i1.2528",
+      "source": "POLICY LAW NOTARY AND REGULATORY ISSUES (POLRI)",
+      "published_at": "2026-12-30T00:00:00+00:00",
       "sentiment": "negative"
     },
     {
-      "title": "A blockchain-based digital governance framework for public subsidy reform: a design science approach",
-      "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
-      "url": "https://doi.org/10.1504/eg.2028.10082535",
-      "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-29T20:45:30.763120+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital governance approach",
-      "short_title": "AI-driven government oversight framework for cryptocurrency transaction networks: a digital go\u2026",
-      "url": "https://doi.org/10.1504/eg.2028.10082846",
-      "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-29T20:45:30.763063+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
-      "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
-      "url": "https://doi.org/10.53558/wsmtdy02",
-      "source": "Maine Policy Review",
-      "published_at": "2026-12-29T20:45:30.763050+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Data Science as a Catalyst for Audit Transformation",
-      "short_title": "Data Science as a Catalyst for Audit Transformation",
-      "url": "https://doi.org/10.56251/clyp9463",
-      "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-29T20:45:30.762952+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
-      "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
-      "url": "https://doi.org/10.56251/tydf1981",
-      "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-29T20:45:30.762869+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Killer Robots \u2013 A Case for SAIs",
-      "short_title": "Killer Robots \u2013 A Case for SAIs",
-      "url": "https://doi.org/10.56251/ojyp9121",
-      "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-29T20:45:30.762858+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "The dark side of public service motivation : Analysis of noble cause corruption based on the Lebanese case",
-      "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
-      "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
-      "source": "Gestion et management public",
-      "published_at": "2026-12-29T20:45:30.762697+00:00",
+      "title": "An assessment of political ethics and corruption in local government",
+      "short_title": "An assessment of political ethics and corruption in local government",
+      "url": "https://doi.org/10.48146/odusobiad.1947533",
+      "source": "OD\u00dc Sosyal Bilimler Ara\u015ft\u0131rmalar\u0131 Dergisi (OD\u00dcSOB\u0130AD)",
+      "published_at": "2026-12-30T00:00:00+00:00",
       "sentiment": "negative"
     },
     {
-      "title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause noble \u00e0 partir du cas libanais",
-      "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
-      "url": "https://doi.org/10.3917/gmp.pr1.0018",
-      "source": "Gestion et management public",
-      "published_at": "2026-12-29T20:45:30.762630+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Market Failure or Government Failure? A Response to Jaworski",
-      "short_title": "Market Failure or Government Failure? A Response to Jaworski",
-      "url": "https://doi.org/10.12747/bejr2013.01.08",
-      "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-29T20:45:30.762531+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "THE DARK SIDE OF SOCIAL PARTNERSHIP: CORRUPTION AS PARTICULARISTIC COOPERATION",
-      "short_title": "THE DARK SIDE OF SOCIAL PARTNERSHIP: CORRUPTION AS PARTICULARISTIC COOPERATION",
-      "url": "https://doi.org/10.23856/7716",
-      "source": "Scientific Journal of Polonia University",
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "\u0406\u041d\u0422\u0415\u041b\u0415\u041a\u0422\u0423\u0410\u041b\u0406\u0417\u0410\u0426\u0406\u042f \u0410\u041d\u0410\u041b\u0406\u0417\u0423 \u0422\u0410 \u0410\u0423\u0414\u0418\u0422\u0423 \u0414\u0406\u042f\u041b\u042c\u041d\u041e\u0421\u0422\u0406 \u041f\u0420\u041e\u041c\u0418\u0421\u041b\u041e\u0412\u0418\u0425 \u041f\u0406\u0414\u041f\u0420\u0418\u0404\u041c\u0421\u0422\u0412 \u0421\u0423\u0421\u041f\u0406\u041b\u042c\u041d\u041e\u0413\u041e \u0406\u041d\u0422\u0415\u0420\u0415\u0421\u0423 \u042f\u041a \u0410\u041d\u0422\u0418\u041a\u041e\u0420\u0423\u041f\u0426\u0406\u0419\u041d\u0418\u0419 \u0406\u041c\u041f\u0415\u0420\u0410\u0422\u0418\u0412 \u0421\u0418\u0421\u0422\u0415\u041c\u0418 \u041d\u0410\u0426\u0406\u041e\u041d\u0410\u041b\u042c\u041d\u041e\u0407 \u0411\u0415\u0417\u041f\u0415\u041a\u0418",
-      "short_title": "\u0406\u041d\u0422\u0415\u041b\u0415\u041a\u0422\u0423\u0410\u041b\u0406\u0417\u0410\u0426\u0406\u042f \u0410\u041d\u0410\u041b\u0406\u0417\u0423 \u0422\u0410 \u0410\u0423\u0414\u0418\u0422\u0423 \u0414\u0406\u042f\u041b\u042c\u041d\u041e\u0421\u0422\u0406 \u041f\u0420\u041e\u041c\u0418\u0421\u041b\u041e\u0412\u0418\u0425 \u041f\u0406\u0414\u041f\u0420\u0418\u0404\u041c\u0421\u0422\u0412 \u0421\u0423\u0421\u041f\u0406\u041b\u042c\u041d\u041e\u0413\u041e \u0406\u041d\u0422\u0415\u0420\u0415\u0421\u0423 \u042f\u041a\u2026",
-      "url": "https://doi.org/10.32782/infrastruct93-23",
-      "source": "Market Infrastructure",
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "THE IMPACT OF CORRUPTION ON GLOBALIZATION: A SPATIAL ANALYSIS OF EUROPEAN COUNTRIES",
-      "short_title": "THE IMPACT OF CORRUPTION ON GLOBALIZATION: A SPATIAL ANALYSIS OF EUROPEAN COUNTRIES",
-      "url": "https://doi.org/10.13165/vpa-26-25-4-06",
-      "source": "Public Policy and Administration",
-      "published_at": "2026-12-29T00:00:00+00:00",
+      "title": "Good Governance to Prevent Corruption in Local Government after Kejari Hulu Sungai Utara Extortion Case",
+      "short_title": "Good Governance to Prevent Corruption in Local Government after Kejari Hulu Sungai Utara Extor\u2026",
+      "url": "https://doi.org/10.58218/kasta.v6i5.4767",
+      "source": "KASTA : Jurnal Ilmu Sosial, Agama, Budaya dan Terapan",
+      "published_at": "2026-12-30T00:00:00+00:00",
       "sentiment": "negative"
     }
   ],
@@ -225,6 +241,14 @@
       "url": "https://doi.org/10.7336/academicus.2027.35.06",
       "source": "Academicus International Scientific Journal",
       "published_at": "2027-01-01T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "From Internal Cleansing to Comprehensive Reform: Reconstructing Anti-Corruption Legal Culture for POLRI Renewal",
+      "short_title": "From Internal Cleansing to Comprehensive Reform: Reconstructing Anti-Corruption Legal Culture\u2026",
+      "url": "https://doi.org/10.55047/polri.v6i1.2528",
+      "source": "POLICY LAW NOTARY AND REGULATORY ISSUES (POLRI)",
+      "published_at": "2026-12-30T00:00:00+00:00",
       "sentiment": "negative"
     }
   ]
