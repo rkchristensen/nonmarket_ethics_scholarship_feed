@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:51:01.228586+00:00",
+  "updated_at": "2027-01-02T18:55:58.408740+00:00",
   "government": [
     {
       "title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
@@ -82,27 +82,11 @@
       "sentiment": "negative"
     },
     {
-      "title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity Against SARS-CoV-2 Omicron: Booster Vaccination and Hybrid Immune Responses",
-      "short_title": "Academic dissertations and scientific accountability: A critical appraisal of Durable Immunity\u2026",
-      "url": "https://doi.org/10.58612/hs427",
-      "source": "Healthcare Studies",
-      "published_at": "2027-01-01T20:50:58.883898+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bilan d\u2019une recherche immersive en Police Judiciaire fran\u00e7aise",
-      "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
-      "url": "https://doi.org/10.3917/gmp.pr1.0009",
-      "source": "Gestion et management public",
-      "published_at": "2027-01-01T20:50:52.085667+00:00",
-      "sentiment": "negative"
-    },
-    {
       "title": "Data Science as a Catalyst for Audit Transformation",
       "short_title": "Data Science as a Catalyst for Audit Transformation",
       "url": "https://doi.org/10.56251/clyp9463",
       "source": "International Journal of Government Auditing",
-      "published_at": "2027-01-01T20:50:49.680517+00:00",
+      "published_at": "2027-01-02T18:55:49.026645+00:00",
       "sentiment": "positive"
     },
     {
@@ -110,7 +94,7 @@
       "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
       "url": "https://doi.org/10.56251/tydf1981",
       "source": "International Journal of Government Auditing",
-      "published_at": "2027-01-01T20:50:49.680459+00:00",
+      "published_at": "2027-01-02T18:55:49.026581+00:00",
       "sentiment": "positive"
     },
     {
@@ -118,7 +102,7 @@
       "short_title": "Killer Robots \u2013 A Case for SAIs",
       "url": "https://doi.org/10.56251/ojyp9121",
       "source": "International Journal of Government Auditing",
-      "published_at": "2027-01-01T20:50:49.680451+00:00",
+      "published_at": "2027-01-02T18:55:49.026572+00:00",
       "sentiment": "positive"
     },
     {
@@ -126,7 +110,7 @@
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2027-01-01T20:50:49.680353+00:00",
+      "published_at": "2027-01-02T18:55:49.026463+00:00",
       "sentiment": "negative"
     },
     {
@@ -134,7 +118,7 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2027-01-01T20:50:49.680308+00:00",
+      "published_at": "2027-01-02T18:55:49.026412+00:00",
       "sentiment": "negative"
     },
     {
@@ -142,8 +126,16 @@
       "short_title": "Market Failure or Government Failure? A Response to Jaworski",
       "url": "https://doi.org/10.12747/bejr2013.01.08",
       "source": "Business Ethics Journal Review",
-      "published_at": "2027-01-01T20:50:49.680237+00:00",
+      "published_at": "2027-01-02T18:55:49.026332+00:00",
       "sentiment": "negative"
+    },
+    {
+      "title": "Review: Reading Critical Theory from the Field: A Practitioner's Review of Reframing Nonprofit Organizations",
+      "short_title": "Review: Reading Critical Theory from the Field: A Practitioner's Review of Reframing Nonprofit\u2026",
+      "url": "https://doi.org/10.24926/jsepa.v5i1.8330",
+      "source": "Journal of Social Equity and Public Administration",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "sentiment": "positive"
     },
     {
       "title": "Non-Governmental Organizations: Their Impact On Combating Corruption And The Pitfalls They Face",
@@ -194,6 +186,14 @@
       "sentiment": "negative"
     },
     {
+      "title": "The Effect of Budgetary Goal Characteristics and Corruption Perception on Local Government Performance: The Moderating Role of Organizational Culture",
+      "short_title": "The Effect of Budgetary Goal Characteristics and Corruption Perception on Local Government Per\u2026",
+      "url": "https://doi.org/10.47191/jefms/v9-i12-52",
+      "source": "Journal of Economics, Finance And Management Studies",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "sentiment": "negative"
+    },
+    {
       "title": "The Politics of Beauty, Corruption and Sexuality in the San Andr\u00e9s Islands: A Caribbean Telenovela of Rudeness",
       "short_title": "The Politics of Beauty, Corruption and Sexuality in the San Andr\u00e9s Islands: A Caribbean Teleno\u2026",
       "url": "https://doi.org/10.31273/7dhfbz58",
@@ -208,17 +208,17 @@
       "source": "KMC Research Journal",
       "published_at": "2026-12-31T00:00:00+00:00",
       "sentiment": "negative"
-    },
-    {
-      "title": "Digital Dakwah Bil Lisan for Corruption Prevention Through Religious Moderation Values",
-      "short_title": "Digital Dakwah Bil Lisan for Corruption Prevention Through Religious Moderation Values",
-      "url": "https://doi.org/10.32505/hikmah.v17i2.16356",
-      "source": "Al-Hikmah Media Dakwah, Komunikasi, Sosial dan Kebudayaan",
-      "published_at": "2026-12-31T00:00:00+00:00",
-      "sentiment": "negative"
     }
   ],
   "nonprofit": [
+    {
+      "title": "Review: Reading Critical Theory from the Field: A Practitioner's Review of Reframing Nonprofit Organizations",
+      "short_title": "Review: Reading Critical Theory from the Field: A Practitioner's Review of Reframing Nonprofit\u2026",
+      "url": "https://doi.org/10.24926/jsepa.v5i1.8330",
+      "source": "Journal of Social Equity and Public Administration",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "sentiment": "positive"
+    },
     {
       "title": "Non-Governmental Organizations: Their Impact On Combating Corruption And The Pitfalls They Face",
       "short_title": "Non-Governmental Organizations: Their Impact On Combating Corruption And The Pitfalls They Face",
